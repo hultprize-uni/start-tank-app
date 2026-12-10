@@ -18,32 +18,32 @@
     "e2e:db": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON e2e/setup-db.ts"
   },
   "dependencies": {
-    "@fontsource-variable/archivo": "^5.3.0",
-    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource-variable/archivo": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
     "@neon/auth": "^0.8.2",
-    "@neondatabase/serverless": "^1.2.0",
-    "jose": "^6.2.16",
+    "@neondatabase/serverless": "^1.2.2",
+    "jose": "^6.3.0",
     "next": "15.5.29",
-    "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.65.2",
     "@testing-library/jest-dom": "^8.0.0",
     "@testing-library/react": "^16.3.3",
-    "@testing-library/user-event": "^14.6.13",
+    "@testing-library/user-event": "^14.6.14",
     "@types/node": "^20",
     "@types/pg": "^8.23.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "eslint": "^9",
     "eslint-config-next": "15.5.29",
     "jsdom": "^31.0.1",
     "pg": "^8.23.1",
     "typescript": "^5",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.32.1",
   "engines": {
